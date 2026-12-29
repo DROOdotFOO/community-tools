@@ -27,8 +27,8 @@ A facilitator may be closed source, paid, or require an API key.
 
 ## Removal
 
-A row is removed when its tool no longer meets these criteria. A notice is first posted on an issue in this repository, naming the criterion and mentioning the requester. If the tool does not meet the criteria again within 30 days, the row is removed. A listing that puts users at risk is removed immediately. A removed tool can be requested again.
+A row is removed when its tool no longer meets these criteria. A notice is first posted on an issue in this repository, naming the criterion and mentioning the requester. If the tool does not meet the criteria again within 14 days, the row is removed. A listing that puts users at risk is removed immediately. A removed tool can be requested again.
 
 ## Changing the criteria
 
-A change to this file is a pull request approved by the x402 core team (`@x402-foundation/core`). A stricter criterion applies to existing listings 30 days after it is merged; after that, the removal process above applies.
+A change to this file is a pull request approved by the x402 core team (`@x402-foundation/core`). A stricter criterion also applies to existing listings. One that does not meet it gets a notice at the next weekly check, and the removal process above applies.
